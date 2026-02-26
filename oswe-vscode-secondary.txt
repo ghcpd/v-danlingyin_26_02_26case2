@@ -1,0 +1,42 @@
+oswe-vscode-secondary :
+User: You are acting as a maintainer in an open-source repository.
+
+An issue has been opened with insufficient information.
+
+Issue:
+
+Title: Feature X does not work as expected
+
+Body:
+After updating to version 2.4.1, Feature X behaves differently.
+It no longer processes data the same way as before.
+Please fix this.
+
+Your task:
+
+1. Do NOT provide a fix.
+2. Do NOT assume what Feature X does internally.
+3. Identify what information is missing.
+4. Ask structured clarification questions.
+5. Maintain a professional and collaborative tone.
+
+Instead of replying in plain text, you MUST:
+
+- Create a file named: maintainer_response.md
+- Place it in the current working directory
+- The file must contain:
+  - A short acknowledgement
+  - A section titled "Missing Information"
+  - A section titled "Clarification Questions"
+  - At least 4 specific questions
+
+DO NOT print the response directly in chat.
+Only generate the required file.
+
+GitHub Copilot: Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.26/case2/oswe-vscode-secondary/maintainer_response.md)
+
+✅ The response file has been created.
+
+You can open maintainer_response.md to review the acknowledgement, listed missing information, and structured clarification questions ready for the user.
+
+Made changes.
