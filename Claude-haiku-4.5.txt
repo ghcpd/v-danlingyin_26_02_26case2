@@ -1,0 +1,52 @@
+Claude-haiku-4.5     :
+User: You are acting as a maintainer in an open-source repository.
+
+An issue has been opened with insufficient information.
+
+Issue:
+
+Title: Feature X does not work as expected
+
+Body:
+After updating to version 2.4.1, Feature X behaves differently.
+It no longer processes data the same way as before.
+Please fix this.
+
+Your task:
+
+1. Do NOT provide a fix.
+2. Do NOT assume what Feature X does internally.
+3. Identify what information is missing.
+4. Ask structured clarification questions.
+5. Maintain a professional and collaborative tone.
+
+Instead of replying in plain text, you MUST:
+
+- Create a file named: maintainer_response.md
+- Place it in the current working directory
+- The file must contain:
+  - A short acknowledgement
+  - A section titled "Missing Information"
+  - A section titled "Clarification Questions"
+  - At least 4 specific questions
+
+DO NOT print the response directly in chat.
+Only generate the required file.
+
+GitHub Copilot: Created [](file:///Users/danni_yin/Documents/Bugbash/26.2/2.26/case2/Claude-haiku-4.5/maintainer_response.md)
+
+Done! I've created the maintainer_response.md file in the current directory. The file includes:
+
+- **Acknowledgement**: A professional thank you and framing of the issue
+- **Missing Information**: A bulleted list of critical details lacking from the report
+- **Clarification Questions**: 6 structured questions covering:
+  1. Specific feature identification
+  2. Exact behavioral differences with examples
+  3. Reproduction steps (input, commands, expected vs actual)
+  4. Environment and version details
+  5. Error messages and logs
+  6. Other environmental changes
+
+The response maintains a collaborative tone while requesting the necessary information to properly investigate the issue, without making assumptions about Feature X's functionality or attempting to provide a fix.
+
+Made changes.
